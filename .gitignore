@@ -1,0 +1,40 @@
+# Python
+venv/
+.venv/
+backend/venv/
+
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build
+dist/
+frontend/dist/
+
+# Database
+qdrant_data/
+chromadb/
+
+# Env
+.env
+
+# IDE
+.vscode/
+# Audio
+*.wav
+
+# Zip files
+*.zip
+
+# Database
+*.db
+data/cache.db
+
+# Backup files
+*.bak
+
+# Logs
+*.log
